@@ -154,7 +154,7 @@
   </url>
   <url>
     <loc>https://dorianbailey.com/journal/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/legends/legends-26.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/north-east/north-east-08.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/estate-sales/estate-sale-canopy.jpg</image:loc></image:image>
@@ -166,6 +166,7 @@
     <image:image><image:loc>https://dorianbailey.com/assets/photos/estate-sales/estate-sale-garage.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/legends/legends-25.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dorianbailey.com/assets/photos/estate-sales/estate-sale-garage-collectibles.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://dorianbailey.com/journal/legends-expo-metazoo-tournament/</loc>
@@ -256,7 +257,7 @@
   </url>
   <url>
     <loc>https://dorianbailey.com/journal/green-eyes-festival-chickamauga/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-06.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-04.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-05.jpg</image:loc></image:image>
@@ -267,5 +268,12 @@
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-11.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-13.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-15.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dorianbailey.com/journal/selling-toy-lego-video-game-collections/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://dorianbailey.com/assets/photos/estate-sales/estate-sale-garage-collectibles.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dorianbailey.com/assets/photos/estate-sales/estate-sale-crowd.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dorianbailey.com/assets/photos/estate-sales/estate-sale-news.jpg</image:loc></image:image>
   </url>
 </urlset>
