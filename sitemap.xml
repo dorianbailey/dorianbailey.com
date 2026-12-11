@@ -154,7 +154,7 @@
   </url>
   <url>
     <loc>https://dorianbailey.com/journal/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/legends/legends-26.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/north-east/north-east-08.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/estate-sales/estate-sale-canopy.jpg</image:loc></image:image>
@@ -168,6 +168,7 @@
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-06.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/estate-sales/estate-sale-garage-collectibles.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/mothman/mothman-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dorianbailey.com/assets/photos/mothman/mothman-15.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://dorianbailey.com/journal/legends-expo-metazoo-tournament/</loc>
@@ -279,7 +280,13 @@
   </url>
   <url>
     <loc>https://dorianbailey.com/journal/mothman-road-trip-point-pleasant/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/mothman/mothman-02.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dorianbailey.com/journal/metazoo-vhs-card-reveals/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://dorianbailey.com/assets/photos/mothman/mothman-15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-08.jpg</image:loc></image:image>
   </url>
 </urlset>
