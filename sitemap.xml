@@ -154,7 +154,7 @@
   </url>
   <url>
     <loc>https://dorianbailey.com/journal/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/legends/legends-26.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/north-east/north-east-08.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/estate-sales/estate-sale-canopy.jpg</image:loc></image:image>
@@ -260,7 +260,7 @@
   </url>
   <url>
     <loc>https://dorianbailey.com/journal/green-eyes-festival-chickamauga/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-06.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-04.jpg</image:loc></image:image>
     <image:image><image:loc>https://dorianbailey.com/assets/photos/green-eyes/green-eyes-05.jpg</image:loc></image:image>
@@ -300,6 +300,11 @@
   </url>
   <url>
     <loc>https://dorianbailey.com/journal/lake-erie-monster-bessie/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://dorianbailey.com/journal/ole-green-eyes-chickamauga-legend/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://dorianbailey.com/assets/photos/legends/legends-23.jpg</image:loc></image:image>
   </url>
 </urlset>
